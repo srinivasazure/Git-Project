@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git Collaboration Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Git Collaboration Assignment</h1>
+        <p>Working together with Git and GitHub</p>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <h2>Two Developers, One Project</h2>
+            <p>
+                This sample page demonstrates how two developers can contribute
+                code to the same project using branches, forks and pull requests.
+            </p>
+        </section>
+
+        <section class="developer-grid" aria-label="Developer roles">
+            <article class="developer-card">
+                <span class="tag tag-primary">Original repository</span>
+                <h2>User-1</h2>
+                <p>Creates the repository, creates branches, writes the initial
+                   code and pushes it to GitHub.</p>
+                <ul>
+                    <li>Create master, dev and QA branches</li>
+                    <li>Commit and push the code</li>
+                    <li>Review incoming pull requests</li>
+                </ul>
+            </article>
+
+            <article class="developer-card">
+                <span class="tag tag-secondary">Forked repository</span>
+                <h2>User-2</h2>
+                <p>Forks User-1's repository, adds a feature and proposes the
+                   changes through a pull request.</p>
+                <ul>
+                    <li>Fork and clone the repository</li>
+                    <li>Create a feature branch</li>
+                    <li>Commit, push and open a pull request</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="workflow">
+            <h2>Collaboration workflow</h2>
+            <ol>
+                <li>User-1 creates the repository and branches.</li>
+                <li>User-1 commits and pushes the initial code.</li>
+                <li>User-2 forks the repository and adds new code.</li>
+                <li>User-2 pushes the feature branch and creates a pull request.</li>
+                <li>User-1 reviews and merges the pull request into master.</li>
+            </ol>
+        </section>
+
+        <section class="demo">
+            <h2>Try the JavaScript interaction</h2>
+            <p id="status-message" aria-live="polite">
+                Click the button to see a sample project status.
+            </p>
+            <button id="status-button" type="button">Check project status</button>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Git Collaboration Assignment</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
