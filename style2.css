@@ -1,0 +1,57 @@
+.site-header h1 {
+    margin: 0 0 8px;
+    font-size: 2rem;
+}
+
+.site-header p {
+    margin: 0;
+    color: #dce7f7;
+}
+
+.container {
+    width: min(100% - 32px, 960px);
+    margin: 32px auto;
+}
+
+.intro,
+.workflow,
+.demo,
+.developer-card {
+    padding: 24px;
+    margin-bottom: 22px;
+    background: white;
+    border: 1px solid #e1e7f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(30, 50, 80, 0.05);
+}
+
+h2 {
+    margin-top: 0;
+    color: #243b63;
+}
+
+.developer-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.developer-card {
+    margin-bottom: 0;
+}
+
+.tag {
+    display: inline-block;
+    padding: 5px 10px;
+    margin-bottom: 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.tag-primary {
+    color: #174a8b;
+    background: #e5f0ff;
+}
+
+.tag-secondary {
